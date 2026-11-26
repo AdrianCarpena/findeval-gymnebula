@@ -5,3 +5,8 @@ __pycache__/
 npm-debug.log*
 Thumbs.db
 .DS_Store
+
+# Infraestructura: certificados y credenciales privadas
+infra/nginx/certs/*.key
+infra/nginx/certs/*.pem
+infra/nginx/auth/*
