@@ -1,5 +1,5 @@
 // Front de GymNebula — SPA ligera que consume la API
-const API = window.API_URL || 'http://localhost:3000';
+const API = '';
 
 function msg(t) { document.getElementById('msg').textContent = t; }
 
