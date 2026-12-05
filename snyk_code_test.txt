@@ -1,0 +1,54 @@
+
+Testing C:\Users\Adrian\Downloads\findeval-gymnebula ...
+
+Open Issues
+
+ ✗ [LOW] Use of Password Hash With Insufficient Computational Effort
+   Finding ID: b92256b4-d95e-4d0e-a9d2-a1c2839bdfff
+   Path: api/server.js, line 53
+   Info: MD5 hash (used in crypto.createHash) is insecure. Consider changing it to a secure hashing algorithm.
+
+ ✗ [MEDIUM] DOM-based Cross-site Scripting (XSS)
+   Finding ID: 0378c3d5-e787-45a5-9590-200b33180db6
+   Path: web/app.js, line 51
+   Info: Unsanitized input from data from a remote resource flows into innerHTML, where it is used to dynamically construct the HTML page on client side. This may result in a DOM Based Cross-Site Scripting attack (DOMXSS).
+
+ ✗ [MEDIUM] Information Exposure - X-Powered-By Header
+   Finding ID: 93a3cd1e-6c83-4712-b55d-378b7ee75bf8
+   Path: api/server.js, line 11
+   Info: Disable X-Powered-By header for your Express app (consider using Helmet middleware), because it exposes information about the used framework to potential attackers.
+
+ ✗ [MEDIUM] Information Exposure - Server Error Message
+   Finding ID: bf2aa7de-f5bc-40d7-afc8-e5fa4d688bf2
+   Path: api/server.js, line 28
+   Info: An error object flows to json and is leaked to the attacker. This may disclose important information about the application to an attacker.
+
+ ✗ [MEDIUM] Origin Validation Error
+   Finding ID: 755aac54-f154-458a-913e-79ebe8af6001
+   Path: api/server.js, line 16
+   Info: Setting set header to "*" in set might be too permissive. This allows malicious code on other domains to communicate with the application, which is a security risk
+
+ ✗ [HIGH] Improper Neutralization of Directives in Statically Saved Code
+   Finding ID: 96316e4f-c3f4-48cc-bb01-0cb6bafbde5e
+   Path: api/server.js, line 104
+   Info: Unsanitized input from an HTTP parameter flows into ejs.render, where it is used to construct a template that gets rendered. This may result in a Server-Side Template Injection vulnerability.
+
+
+
+╭──────────────────────────────────────────────────────────────────────╮
+│ Test Summary                                                         │
+│                                                                      │
+│   Organization:      adrian.carpena                                  │
+│   Test type:         Static code analysis                            │
+│   Project path:      C:\Users\Adrian\Downloads\findeval-gymnebula    │
+│                                                                      │
+│   Total issues:   6                                                  │
+│   Ignored issues: 0 [ 0 HIGH  0 MEDIUM  0 LOW ]                      │
+│   Open issues:    6 [ 1 HIGH  4 MEDIUM  1 LOW ]                      │
+╰──────────────────────────────────────────────────────────────────────╯
+    
+💡 Tip
+
+   To view ignored issues, use the --include-ignores option.
+                                                            
+

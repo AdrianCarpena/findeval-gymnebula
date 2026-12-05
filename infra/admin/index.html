@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración - GymNebula</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <main class="contenedor">
+        <header>
+            <h1>GymNebula</h1>
+            <p>Panel de administración</p>
+        </header>
+
+        <section>
+            <h2>Acceso administrativo</h2>
+            <p>Inicia sesión con tu cuenta de administrador.</p>
+
+            <form id="form-login">
+                <label for="email">Correo electrónico</label>
+                <input id="email" type="email" required>
+
+                <label for="password">Contraseña</label>
+                <input id="password" type="password" required>
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <div id="resultado" role="status"></div>
+        </section>
+
+        <section id="zona-ingresos" hidden>
+            <h2>Ingresos del gimnasio</h2>
+            <pre id="datos-ingresos"></pre>
+            <button id="salir">Cerrar sesión</button>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>

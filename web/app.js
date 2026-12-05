@@ -78,12 +78,11 @@ function diploma() {
   if (t) window.open(API + '/api/diploma?texto=' + encodeURIComponent(t), '_blank');
 }
 
-async function ingresos() {
-  try {
-    const r = await pedir(API + '/api/admin/ingresos', { headers: cabecera() });
-    msg(JSON.stringify(r));
-  } catch (e) { msg(e.message); }
-}
+window.cerrarSesion = function() {
+    localStorage.removeItem('token');
+    localStorage.removeItem('nombre');
+    location.reload();
+};
 
 const TOKEN_GUARDADO = localStorage.getItem('token');
 if (TOKEN_GUARDADO) mostrarApp().catch(() => localStorage.removeItem('token'));

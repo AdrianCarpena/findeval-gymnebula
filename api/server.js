@@ -37,6 +37,19 @@ function auth(req, res, next) {
   next();
 }
 
+// Solo permite acceder a las rutas administrativas desde Nginx de gestión
+function soloGestion(req, res, next) {
+  const ipOrigen = (req.socket.remoteAddress || '').replace(/^::ffff:/, '');
+
+  if (ipOrigen !== '172.30.0.10') {
+    return res.status(403).json({
+      error: 'Acceso permitido únicamente desde la red de gestión'
+    });
+  }
+
+  next();
+}
+
 const HASH = p => crypto.createHash('md5').update(String(p)).digest('hex');
 
 app.get('/api/salud', (req, res) => res.json({ ok: true, servicio: 'gymnebula-api' }));
@@ -91,7 +104,7 @@ app.get('/api/diploma', (req, res) => {
   res.type('html').send(ejs.render(plantilla, {}));
 });
 
-app.get('/api/admin/ingresos', auth, (req, res) => {
+app.get('/api/admin/ingresos', soloGestion, auth, (req, res) => {
   if (req.user.role !== 'admin') return res.status(403).json({ error: 'Requiere administrador' });
   res.json({ mes: 'noviembre', cuotas: 18450, reservasPremium: 214 });
 });

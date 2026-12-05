@@ -1,0 +1,280 @@
+Testing  (package-lock.json) ...
+
+Tested 86 dependencies for known issues, found 30 issues, 37 vulnerable paths.
+
+Open Security issues: 30
+
+ ✗ [LOW] Cross-site Scripting
+   Finding ID: SNYK-JS-SEND-7926862
+   Info: https://snyk.io/vuln/SNYK-JS-SEND-7926862
+   Introduced by: send
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > send@0.17.1
+
+ ✗ [LOW] Cross-site Scripting
+   Finding ID: SNYK-JS-SERVESTATIC-7926865
+   Info: https://snyk.io/vuln/SNYK-JS-SERVESTATIC-7926865
+   Introduced by: serve-static
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > serve-static@1.14.1
+
+ ✗ [MEDIUM] Allocation of Resources Without Limits or Throttling
+   Finding ID: SNYK-JS-BODYPARSER-17906397
+   Info: https://snyk.io/vuln/SNYK-JS-BODYPARSER-17906397
+   Introduced by: body-parser
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > body-parser@1.19.0
+
+ ✗ [MEDIUM] Cross-site Scripting (XSS)
+   Finding ID: SNYK-JS-COOKIE-8163060
+   Info: https://snyk.io/vuln/SNYK-JS-COOKIE-8163060
+   Introduced by: cookie
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > cookie@0.4.0
+
+ ✗ [MEDIUM] Improper Control of Dynamically-Managed Code Resources
+   Finding ID: SNYK-JS-EJS-6689533
+   Info: https://snyk.io/vuln/SNYK-JS-EJS-6689533
+   Introduced by: ejs
+   Introduced through: gymnebula-api@1.0.0 > ejs@3.1.6
+
+ ✗ [MEDIUM] Open Redirect
+   Finding ID: SNYK-JS-EXPRESS-6474509
+   Info: https://snyk.io/vuln/SNYK-JS-EXPRESS-6474509
+   Introduced by: express
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1
+
+ ✗ [MEDIUM] Cross-site Scripting
+   Finding ID: SNYK-JS-EXPRESS-7926867
+   Info: https://snyk.io/vuln/SNYK-JS-EXPRESS-7926867
+   Introduced by: express
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1
+
+ ✗ [MEDIUM] Improper Authentication
+   Finding ID: SNYK-JS-JSONWEBTOKEN-3180022
+   Info: https://snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180022
+   Introduced by: jsonwebtoken
+   Introduced through: gymnebula-api@1.0.0 > jsonwebtoken@8.5.1
+
+ ✗ [MEDIUM] Improper Restriction of Security Token Assignment
+   Finding ID: SNYK-JS-JSONWEBTOKEN-3180024
+   Info: https://snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180024
+   Introduced by: jsonwebtoken
+   Introduced through: gymnebula-api@1.0.0 > jsonwebtoken@8.5.1
+
+ ✗ [MEDIUM] Use of a Broken or Risky Cryptographic Algorithm
+   Finding ID: SNYK-JS-JSONWEBTOKEN-3180026
+   Info: https://snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180026
+   Introduced by: jsonwebtoken
+   Introduced through: gymnebula-api@1.0.0 > jsonwebtoken@8.5.1
+
+ ✗ [MEDIUM] Asymmetric Resource Consumption (Amplification)
+   Finding ID: SNYK-JS-MINIMATCH-22111072
+   Info: https://snyk.io/vuln/SNYK-JS-MINIMATCH-22111072
+   Introduced by: minimatch
+   Introduced through: gymnebula-api@1.0.0 > ejs@3.1.6 > jake@10.9.4 > filelist@1.0.6 > minimatch@5.1.9
+
+ ✗ [MEDIUM] Prototype Poisoning
+   Finding ID: SNYK-JS-MYSQL2-6591084
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-6591084
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+ ✗ [MEDIUM] Use of Web Browser Cache Containing Sensitive Information
+   Finding ID: SNYK-JS-MYSQL2-6591300
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-6591300
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+ ✗ [MEDIUM] Regular Expression Denial of Service (ReDoS)
+   Finding ID: SNYK-JS-PATHTOREGEXP-15789761
+   Info: https://snyk.io/vuln/SNYK-JS-PATHTOREGEXP-15789761
+   Introduced by: path-to-regexp
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > path-to-regexp@0.1.7
+
+ ✗ [MEDIUM] Regular Expression Denial of Service (ReDoS)
+   Finding ID: SNYK-JS-PATHTOREGEXP-7925106
+   Info: https://snyk.io/vuln/SNYK-JS-PATHTOREGEXP-7925106
+   Introduced by: path-to-regexp
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > path-to-regexp@0.1.7
+
+ ✗ [MEDIUM] Regular Expression Denial of Service (ReDoS)
+   Finding ID: SNYK-JS-PATHTOREGEXP-8482416
+   Info: https://snyk.io/vuln/SNYK-JS-PATHTOREGEXP-8482416
+   Introduced by: path-to-regexp
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > path-to-regexp@0.1.7
+
+ ✗ [MEDIUM] Uncaught Exception
+   Finding ID: SNYK-JS-QS-19432019
+   Info: https://snyk.io/vuln/SNYK-JS-QS-19432019
+   Introduced by: qs
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0
+
+ ✗ [HIGH] Uncaught Exception
+   Finding ID: SNYK-JS-BODYPARSER-21431495
+   Info: https://snyk.io/vuln/SNYK-JS-BODYPARSER-21431495
+   Introduced by: body-parser
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > body-parser@1.19.0
+
+ ✗ [HIGH] Asymmetric Resource Consumption (Amplification)
+   Finding ID: SNYK-JS-BODYPARSER-7926860
+   Info: https://snyk.io/vuln/SNYK-JS-BODYPARSER-7926860
+   Introduced by: body-parser
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > body-parser@1.19.0
+
+ ✗ [HIGH] Remote Code Execution (RCE)
+   Finding ID: SNYK-JS-EJS-2803307
+   Info: https://snyk.io/vuln/SNYK-JS-EJS-2803307
+   Introduced by: ejs
+   Introduced through: gymnebula-api@1.0.0 > ejs@3.1.6
+
+ ✗ [HIGH] Insufficiently Protected Credentials
+   Finding ID: SNYK-JS-MYSQL2-19498545
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-19498545
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+ ✗ [HIGH] Data Amplification
+   Finding ID: SNYK-JS-MYSQL2-19512510
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-19512510
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+ ✗ [HIGH] Prototype Pollution
+   Finding ID: SNYK-JS-MYSQL2-6861580
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-6861580
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+ ✗ [HIGH] Allocation of Resources Without Limits or Throttling
+   Finding ID: SNYK-JS-QS-14724253
+   Info: https://snyk.io/vuln/SNYK-JS-QS-14724253
+   Introduced by: qs
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0
+
+ ✗ [HIGH] Allocation of Resources Without Limits or Throttling
+   Finding ID: SNYK-JS-QS-15268416
+   Info: https://snyk.io/vuln/SNYK-JS-QS-15268416
+   Introduced by: qs
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0
+
+ ✗ [HIGH] Uncaught Exception
+   Finding ID: SNYK-JS-QS-20943482
+   Info: https://snyk.io/vuln/SNYK-JS-QS-20943482
+   Introduced by: qs
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0
+
+ ✗ [HIGH] Prototype Poisoning
+   Finding ID: SNYK-JS-QS-3153490
+   Info: https://snyk.io/vuln/SNYK-JS-QS-3153490
+   Introduced by: qs
+   Introduced through: gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0
+
+ ✗ [CRITICAL] SQL Injection
+   Finding ID: SNYK-JS-MYSQL2-23188839
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-23188839
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+ ✗ [CRITICAL] Remote Code Execution (RCE)
+   Finding ID: SNYK-JS-MYSQL2-6591085
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-6591085
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+ ✗ [CRITICAL] Arbitrary Code Injection
+   Finding ID: SNYK-JS-MYSQL2-6670046
+   Info: https://snyk.io/vuln/SNYK-JS-MYSQL2-6670046
+   Introduced by: mysql2
+   Introduced through: gymnebula-api@1.0.0 > mysql2@2.3.3
+
+Issues to fix by upgrading:
+
+  Upgrade cookie-parser@1.4.6 to cookie-parser@1.4.7 to fix
+  ✗ Cross-site Scripting (XSS) [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-COOKIE-8163060] in cookie@0.4.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > cookie@0.4.0 and 1 other path
+
+  Upgrade ejs@3.1.6 to ejs@5.0.1 to fix
+  ✗ Improper Control of Dynamically-Managed Code Resources [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-EJS-6689533] in ejs@3.1.6
+    introduced by gymnebula-api@1.0.0 > ejs@3.1.6
+  ✗ Asymmetric Resource Consumption (Amplification) [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-MINIMATCH-22111072] in minimatch@5.1.9
+    introduced by gymnebula-api@1.0.0 > ejs@3.1.6 > jake@10.9.4 > filelist@1.0.6 > minimatch@5.1.9
+  ✗ Remote Code Execution (RCE) [HIGH] [https://security.snyk.io/vuln/SNYK-JS-EJS-2803307] in ejs@3.1.6
+    introduced by gymnebula-api@1.0.0 > ejs@3.1.6
+
+  Upgrade express@4.17.1 to express@4.22.3 to fix
+  ✗ Cross-site Scripting [LOW] [https://security.snyk.io/vuln/SNYK-JS-SEND-7926862] in send@0.17.1
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > send@0.17.1 and 1 other path
+  ✗ Cross-site Scripting [LOW] [https://security.snyk.io/vuln/SNYK-JS-SERVESTATIC-7926865] in serve-static@1.14.1
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > serve-static@1.14.1
+  ✗ Allocation of Resources Without Limits or Throttling [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-BODYPARSER-17906397] in body-parser@1.19.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > body-parser@1.19.0
+  ✗ Cross-site Scripting (XSS) [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-COOKIE-8163060] in cookie@0.4.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > cookie@0.4.0 and 1 other path
+  ✗ Open Redirect [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-EXPRESS-6474509] in express@4.17.1
+    introduced by gymnebula-api@1.0.0 > express@4.17.1
+  ✗ Cross-site Scripting [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-EXPRESS-7926867] in express@4.17.1
+    introduced by gymnebula-api@1.0.0 > express@4.17.1
+  ✗ Regular Expression Denial of Service (ReDoS) [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-PATHTOREGEXP-15789761] in path-to-regexp@0.1.7
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > path-to-regexp@0.1.7
+  ✗ Regular Expression Denial of Service (ReDoS) [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-PATHTOREGEXP-7925106] in path-to-regexp@0.1.7
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > path-to-regexp@0.1.7
+  ✗ Regular Expression Denial of Service (ReDoS) [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-PATHTOREGEXP-8482416] in path-to-regexp@0.1.7
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > path-to-regexp@0.1.7
+  ✗ Uncaught Exception [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-QS-19432019] in qs@6.7.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0 and 1 other path
+  ✗ Uncaught Exception [HIGH] [https://security.snyk.io/vuln/SNYK-JS-BODYPARSER-21431495] in body-parser@1.19.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > body-parser@1.19.0
+  ✗ Asymmetric Resource Consumption (Amplification) [HIGH] [https://security.snyk.io/vuln/SNYK-JS-BODYPARSER-7926860] in body-parser@1.19.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > body-parser@1.19.0
+  ✗ Allocation of Resources Without Limits or Throttling [HIGH] [https://security.snyk.io/vuln/SNYK-JS-QS-14724253] in qs@6.7.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0 and 1 other path
+  ✗ Allocation of Resources Without Limits or Throttling [HIGH] [https://security.snyk.io/vuln/SNYK-JS-QS-15268416] in qs@6.7.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0 and 1 other path
+  ✗ Uncaught Exception [HIGH] [https://security.snyk.io/vuln/SNYK-JS-QS-20943482] in qs@6.7.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0 and 1 other path
+  ✗ Prototype Poisoning [HIGH] [https://security.snyk.io/vuln/SNYK-JS-QS-3153490] in qs@6.7.0
+    introduced by gymnebula-api@1.0.0 > express@4.17.1 > qs@6.7.0 and 1 other path
+
+  Upgrade jsonwebtoken@8.5.1 to jsonwebtoken@9.0.0 to fix
+  ✗ Improper Authentication [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180022] in jsonwebtoken@8.5.1
+    introduced by gymnebula-api@1.0.0 > jsonwebtoken@8.5.1
+  ✗ Improper Restriction of Security Token Assignment [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180024] in jsonwebtoken@8.5.1
+    introduced by gymnebula-api@1.0.0 > jsonwebtoken@8.5.1
+  ✗ Use of a Broken or Risky Cryptographic Algorithm [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-JSONWEBTOKEN-3180026] in jsonwebtoken@8.5.1
+    introduced by gymnebula-api@1.0.0 > jsonwebtoken@8.5.1
+
+  Upgrade mysql2@2.3.3 to mysql2@3.25.0 to fix
+  ✗ Prototype Poisoning [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-6591084] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+  ✗ Use of Web Browser Cache Containing Sensitive Information [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-6591300] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+  ✗ Insufficiently Protected Credentials [HIGH] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-19498545] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+  ✗ Data Amplification [HIGH] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-19512510] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+  ✗ Prototype Pollution [HIGH] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-6861580] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+  ✗ SQL Injection [CRITICAL] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-23188839] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+  ✗ Remote Code Execution (RCE) [CRITICAL] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-6591085] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+  ✗ Arbitrary Code Injection [CRITICAL] [https://security.snyk.io/vuln/SNYK-JS-MYSQL2-6670046] in mysql2@2.3.3
+    introduced by gymnebula-api@1.0.0 > mysql2@2.3.3
+
+╭──────────────────────────────────────────────────────────────────────────╮
+│ Test Summary                                                             │
+│                                                                          │
+│   Organization:      adrian.carpena                                      │
+│   Test type:         Software Composition Analysis                       │
+│   Project name:      gymnebula-api                                       │
+│   Project path:      C:\Users\Adrian\Downloads\findeval-gymnebula\api    │
+│   Target file:       package-lock.json                                   │
+│                                                                          │
+│   Total security issues: 30                                              │
+│   Ignored: 0 [ 0 CRITICAL  0 HIGH  0 MEDIUM  0 LOW ]                     │
+│   Open   : 30 [ 3 CRITICAL  10 HIGH  15 MEDIUM  2 LOW ]                  │
+╰──────────────────────────────────────────────────────────────────────────╯
+
+
+💡 Tip
+
+   To view ignored issues, use the --include-ignores option.
+                                                            
+
