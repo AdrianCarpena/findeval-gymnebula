@@ -47,11 +47,32 @@ async function mostrarApp() {
   const tb = document.querySelector('#tabla-clases tbody');
   tb.innerHTML = '';
   for (const c of clases) {
-    const tr = document.createElement('tr');
-    tr.innerHTML = '<td>' + c.nombre + '</td><td>' + c.horario + '</td><td>' + c.plazas_libres + '/' + c.aforo + '</td>' +
-      '<td><button onclick="reservar(' + c.id + ')">Reservar</button></td>';
-    tb.appendChild(tr);
-  }
+  const tr = document.createElement('tr');
+
+  const tdNombre = document.createElement('td');
+  tdNombre.textContent = c.nombre;
+
+  const tdHorario = document.createElement('td');
+  tdHorario.textContent = c.horario;
+
+  const tdPlazas = document.createElement('td');
+  tdPlazas.textContent = c.plazas_libres + '/' + c.aforo;
+
+  const tdReserva = document.createElement('td');
+  const boton = document.createElement('button');
+  boton.textContent = 'Reservar';
+  boton.type = 'button';
+  boton.addEventListener('click', () => reservar(c.id));
+
+  tdReserva.appendChild(boton);
+
+  tr.appendChild(tdNombre);
+  tr.appendChild(tdHorario);
+  tr.appendChild(tdPlazas);
+  tr.appendChild(tdReserva);
+
+  tb.appendChild(tr);
+}
 }
 
 async function reservar(id) {
