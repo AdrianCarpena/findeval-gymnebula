@@ -100,8 +100,8 @@ app.get('/api/reservas/:id', auth, async (req, res) => {
 // Diploma personalizado para la pared del gimnasio
 app.get('/api/diploma', (req, res) => {
   const texto = String(req.query.texto || '');
-  const plantilla = '<h2>Diploma ' + texto + '</h2><p>Emitido por GymNebula</p>';
-  res.type('html').send(ejs.render(plantilla, {}));
+  const plantilla = '<h2>Diploma <%= texto %></h2><p>Emitido por GymNebula</p>';
+  res.type('html').send(ejs.render(plantilla, { texto }));
 });
 
 app.get('/api/admin/ingresos', soloGestion, auth, (req, res) => {
