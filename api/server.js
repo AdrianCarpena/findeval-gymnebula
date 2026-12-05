@@ -11,16 +11,6 @@ const CONFIG = require('./config');
 const app = express();
 const db = mysql.createPool(CONFIG.DB);
 
-// Política de peticiones cruzadas: el frontend y la API viven en hosts distintos
-app.use((req, res, next) => {
-  res.set('Access-Control-Allow-Origin', '*');
-  res.set('Access-Control-Allow-Credentials', 'true');
-  res.set('Access-Control-Allow-Headers', 'Content-Type, Authorization');
-  res.set('Access-Control-Allow-Methods', 'GET, POST, PATCH, OPTIONS');
-  if (req.method === 'OPTIONS') return res.sendStatus(204);
-  next();
-});
-
 app.use(express.json({ limit: '10kb' }));
 
 // Muestra la pila de errores al cliente para depurar rápido
