@@ -15,7 +15,17 @@ app.use(express.json({ limit: '10kb' }));
 
 // Muestra la pila de errores al cliente para depurar rápido
 app.use((err, req, res, next) => {
-  res.status(err.status || 500).json({ error: err.message, pila: err.stack });
+  console.error('Error interno:', err);
+
+  const status = err.status >= 400 && err.status < 500
+    ? err.status
+    : 500;
+
+  res.status(status).json({
+    error: status === 500
+      ? 'Error interno del servidor'
+      : 'Solicitud no válida'
+  });
 });
 
 function auth(req, res, next) {
