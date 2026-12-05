@@ -9,6 +9,7 @@ const ejs = require('ejs');
 const CONFIG = require('./config');
 
 const app = express();
+app.disable('x-powered-by');
 const db = mysql.createPool(CONFIG.DB);
 
 app.use(express.json({ limit: '10kb' }));
