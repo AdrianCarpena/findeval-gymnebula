@@ -91,10 +91,13 @@ app.post('/api/reservar', auth, async (req, res) => {
 app.get('/api/reservas/:id', auth, async (req, res) => {
   const [filas] = await db.query(
     'SELECT r.id, r.clase_id, c.nombre, c.horario, r.usuario_id, u.email FROM reservas r ' +
-    'JOIN clases c ON c.id = r.clase_id JOIN usuarios u ON u.id = r.usuario_id WHERE r.id = ?',
-    [Number(req.params.id)]
+    'JOIN clases c ON c.id = r.clase_id JOIN usuarios u ON u.id = r.usuario_id ' +
+    'WHERE r.id = ? AND r.usuario_id = ?',
+    [Number(req.params.id), req.user.sub]
   );
+
   if (!filas.length) return res.status(404).json({ error: 'Reserva no encontrada' });
+
   res.json(filas[0]);
 });
 
