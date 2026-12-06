@@ -99,11 +99,21 @@ function diploma() {
   if (t) window.open(API + '/api/diploma?texto=' + encodeURIComponent(t), '_blank');
 }
 
-window.cerrarSesion = function() {
+function cerrarSesion() {
     localStorage.removeItem('token');
     localStorage.removeItem('nombre');
     location.reload();
-};
+}
+
+// Asociar los eventos a los elementos de la página
+document.getElementById('btn-entrar').addEventListener('click', entrar);
+document.getElementById('btn-crear').addEventListener('click', crear);
+document.getElementById('btn-ver-reserva').addEventListener('click', ver_reserva);
+document.getElementById('btn-diploma').addEventListener('click', (e) => {
+    e.preventDefault();
+    diploma();
+});
+document.getElementById('btn-salir').addEventListener('click', cerrarSesion);
 
 const TOKEN_GUARDADO = localStorage.getItem('token');
 if (TOKEN_GUARDADO) mostrarApp().catch(() => localStorage.removeItem('token'));
