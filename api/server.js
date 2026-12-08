@@ -14,28 +14,21 @@ const db = mysql.createPool(CONFIG.DB);
 
 app.use(express.json({ limit: '10kb' }));
 
-// Muestra la pila de errores al cliente para depurar rápido
-app.use((err, req, res, next) => {
-  console.error('Error interno:', err);
-
-  const status = err.status >= 400 && err.status < 500
-    ? err.status
-    : 500;
-
-  res.status(status).json({
-    error: status === 500
-      ? 'Error interno del servidor'
-      : 'Solicitud no válida'
-  });
-});
-
 function auth(req, res, next) {
   const h = req.headers.authorization || '';
   const token = h.startsWith('Bearer ') ? h.slice(7) : null;
-  if (!token) return res.status(401).json({ error: 'Falta el token de sesión' });
-  const payload = jwt.verify(token, CONFIG.JWT_SECRET);
-  req.user = payload;
-  next();
+
+  if (!token) {
+    return res.status(401).json({ error: 'Falta el token de sesión' });
+  }
+
+  try {
+    const payload = jwt.verify(token, CONFIG.JWT_SECRET);
+    req.user = payload;
+    next();
+  } catch (err) {
+    return res.status(401).json({ error: 'Token inválido o caducado' });
+  }
 }
 
 // Solo permite acceder a las rutas administrativas desde Nginx de gestión
@@ -61,7 +54,7 @@ app.post('/api/registro', async (req, res) => {
   if (!email || !password) return res.status(400).json({ error: 'Faltan email o password' });
   const [existe] = await db.query('SELECT id FROM usuarios WHERE email = ?', [email]);
   if (existe.length) return res.status(409).json({ error: 'Ese email ya está registrado' });
-  const rolFinal = role || 'cliente';
+  const rolFinal ='cliente';
   await db.query('INSERT INTO usuarios (email, password, nombre, role) VALUES (?,?,?,?)',
     [email, HASH(password), nombre || '', rolFinal]);
   res.status(201).json({ ok: true });
@@ -113,6 +106,27 @@ app.get('/api/admin/ingresos', soloGestion, auth, (req, res) => {
   res.json({ mes: 'noviembre', cuotas: 18450, reservasPremium: 214 });
 });
 
-app.listen(CONFIG.PUERTO, () => {
-  console.log(`gymnebula-api escuchando en http://localhost:${CONFIG.PUERTO}`);
+
+// Registra los errores internamente sin exponer detalles al cliente
+app.use((err, req, res, next) => {
+  console.error('Error interno:', err);
+
+  const status = err.status >= 400 && err.status < 500
+    ? err.status
+    : 500;
+
+  res.status(status).json({
+    error: status === 500
+      ? 'Error interno del servidor'
+      : 'Solicitud no válida'
+  });
 });
+
+
+if (require.main === module) {
+  app.listen(CONFIG.PUERTO, () => {
+    console.log(`gymnebula-api escuchando en http://localhost:${CONFIG.PUERTO}`);
+  });
+}
+
+module.exports = { app, db, auth, soloGestion };

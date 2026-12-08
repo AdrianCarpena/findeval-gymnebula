@@ -4,7 +4,8 @@
   "description": "API de reservas del gimnasio GymNebula (laboratorio con vulnerabilidades DELIBERADAS para practica de fin de evaluacion). NO desplegar fuera del laboratorio.",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "jest --runInBand"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
@@ -12,5 +13,10 @@
     "express": "^4.22.3",
     "jsonwebtoken": "^9.0.3",
     "mysql2": "2.3.3"
+  },
+  "devDependencies": {
+    "dotenv": "^18.0.10",
+    "jest": "^30.4.2",
+    "supertest": "^7.3.2"
   }
 }
